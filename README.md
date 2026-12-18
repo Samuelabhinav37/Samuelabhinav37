@@ -44,18 +44,12 @@ Short, sharp, and it rewired how I think about complexity. "Deep modules" is a p
 
 <!-- SECURITY-START -->
 ## Threat Intelligence Feed
-<sub>Automated · NVD + HaveIBeenPwned · Last updated: 2026-12-17 14:58 UTC</sub>
+<sub>Automated · NVD + HaveIBeenPwned · Last updated: 2026-12-18 14:50 UTC</sub>
 
 | VULNERABILITY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | BREACH DISCLOSURE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :--- | :--- |
-| [**`CVE-2026-98524`**](https://nvd.nist.gov/vuln/detail/CVE-2026-98524) ![HIGH](https://img.shields.io/badge/HIGH-FF6600?style=flat-square) **7.8**<br><sub>In the Linux kernel, the following vulnerability has been resolved:
-
-rds: ib: Clear the sg li...</sub><br><sub>Published: `2026-10-18`</sub> | [**Fnatic**](https://www.google.com/search?q=Fnatic%20data%20breach&tbm=nws) &nbsp; <sub>`fnatic.com`</sub><br><sub>**269,727** accounts compromised</sub><br><sub>Data: `dates of birth` `email addresses` `geographic locations` &nbsp;·&nbsp; Added: `2026-12-12`</sub> |
-| [**`CVE-2026-98520`**](https://nvd.nist.gov/vuln/detail/CVE-2026-98520) ![HIGH](https://img.shields.io/badge/HIGH-FF6600?style=flat-square) **7.8**<br><sub>In the Linux kernel, the following vulnerability has been resolved:
-
-drm/amdkfd: fix use-afte...</sub><br><sub>Published: `2026-10-18`</sub> | [**BreachForumsBreachedSt**](https://www.google.com/search?q=BreachForumsBreachedSt%20data%20breach&tbm=nws) &nbsp; <sub>`breached.st`</sub><br><sub>**330,428** accounts compromised</sub><br><sub>Data: `display names` `email addresses` `usernames` &nbsp;·&nbsp; Added: `2026-12-10`</sub> |
-| [**`CVE-2026-98518`**](https://nvd.nist.gov/vuln/detail/CVE-2026-98518) ![HIGH](https://img.shields.io/badge/HIGH-FF6600?style=flat-square) **7.0**<br><sub>In the Linux kernel, the following vulnerability has been resolved:
-
-drm/nouveau/dmem: pin VR...</sub><br><sub>Published: `2026-10-18`</sub> | [**DoorDash2026**](https://www.google.com/search?q=DoorDash2026%20data%20breach&tbm=nws) &nbsp; <sub>`doordash.com`</sub><br><sub>**273,905,108** accounts compromised</sub><br><sub>Data: `email addresses` `names` `phone numbers` &nbsp;·&nbsp; Added: `2026-12-07`</sub> |
+| [**`CVE-2026-11319`**](https://nvd.nist.gov/vuln/detail/CVE-2026-11319) ![MEDIUM](https://img.shields.io/badge/MEDIUM-FFAA00?style=flat-square) **6.2**<br><sub>TickTick Android application (com.ticktick.task) 8.2.2.0 contains a path traversal vulnerabil...</sub><br><sub>Published: `2026-10-19`</sub> | [**Fnatic**](https://www.google.com/search?q=Fnatic%20data%20breach&tbm=nws) &nbsp; <sub>`fnatic.com`</sub><br><sub>**269,727** accounts compromised</sub><br><sub>Data: `dates of birth` `email addresses` `geographic locations` &nbsp;·&nbsp; Added: `2026-12-12`</sub> |
+| [**`CVE-2026-112377`**](https://nvd.nist.gov/vuln/detail/CVE-2026-112377) ![HIGH](https://img.shields.io/badge/HIGH-FF6600?style=flat-square) **7.4**<br><sub>CCC Attestation SIG attested-tls-poc through commit 731ca82 fails to bind early attestation E...</sub><br><sub>Published: `2026-10-19`</sub> | [**BreachForumsBreachedSt**](https://www.google.com/search?q=BreachForumsBreachedSt%20data%20breach&tbm=nws) &nbsp; <sub>`breached.st`</sub><br><sub>**330,428** accounts compromised</sub><br><sub>Data: `display names` `email addresses` `usernames` &nbsp;·&nbsp; Added: `2026-12-10`</sub> |
+| [**`CVE-2026-112248`**](https://nvd.nist.gov/vuln/detail/CVE-2026-112248) ![MEDIUM](https://img.shields.io/badge/MEDIUM-FFAA00?style=flat-square) **4.7**<br><sub>A security vulnerability has been detected in grandnode grandnode2 up to 2.3.0. This impacts ...</sub><br><sub>Published: `2026-10-19`</sub> | [**DoorDash2026**](https://www.google.com/search?q=DoorDash2026%20data%20breach&tbm=nws) &nbsp; <sub>`doordash.com`</sub><br><sub>**273,905,108** accounts compromised</sub><br><sub>Data: `email addresses` `names` `phone numbers` &nbsp;·&nbsp; Added: `2026-12-07`</sub> |
 <!-- SECURITY-END -->
 ---
